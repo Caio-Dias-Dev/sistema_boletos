@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Boleto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <div id="loginScreen" class="container">
+        <h2>Login</h2>
+
+        <input type="email" id="email" placeholder="E-mail" />
+        <input type="password" id="senha" placeholder="Senha" />
+
+        <button onclick="fazerLogin()">Entrar</button>
+
+        <p id="loginMsg" class="msg"></p>
+    </div>
+
+    
+    <div id="homeScreen" class="container hidden">
+        <h2>Bem-vindo!</h2>
+        <button onclick="gerarBoleto()">Gerar Boleto</button>
+        <p id="boletoMsg" class="msg"></p>
+
+        <div id="boletoArea" class="boleto hidden">
+            <h3>Boleto Gerado</h3>
+            <p>Valor: R$ 150,00</p>
+            <p>Vencimento: 25/12/2025</p>
+            <button onclick="downloadBoleto()">Baixar Boleto</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
